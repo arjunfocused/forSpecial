@@ -1,20 +1,62 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# forSpecial - Valentine's Landing Page
 
-# Run and deploy your AI Studio app
+A respectful, emotional, mobile-first Valentine's website designed for a long-distance story across India and Pakistan.
 
-This contains everything you need to run your app locally.
+## Stack
 
-View your app in AI Studio: https://ai.studio/apps/drive/1sNsfUf6NDBBSyhG3efimufseH327O2o-
+- HTML
+- CSS
+- Vanilla JavaScript
+- Vite (for local dev/build only)
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+## Local Run
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Start dev server:
+   ```bash
+   npm run dev
+   ```
+3. Build production files:
+   ```bash
+   npm run build
+   ```
+
+## Personalization
+
+1. Replace gallery placeholder images in `assets/memories/` with your own photos.
+2. Add your audio file at `assets/music/our-song.mp3` for the music button.
+3. Update any text in `index.html` as needed.
+
+## Deploy to GitHub Pages
+
+This project is configured with `base: '/forSpecial/'` and includes deploy scripts.
+
+1. Ensure repo name is exactly `forSpecial`.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Deploy:
+   ```bash
+   npm run deploy
+   ```
+4. In GitHub repo settings:
+   - Go to **Settings > Pages**.
+   - Source should be `gh-pages` branch (root).
+
+## Deploy to Netlify
+
+1. Push code to GitHub.
+2. In Netlify, import the repository.
+3. Use:
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+4. Deploy.
+
+## Notes
+
+- No autoplay music is used; audio starts only after user interaction.
+- Scroll reveal animations and tap-to-reveal notes are implemented in `script.js`.

@@ -1,83 +1,230 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Across Borders</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              serif: ['"Cormorant Garamond"', 'serif'],
-              sans: ['"Montserrat"', 'sans-serif'],
-            },
-            colors: {
-              rose: {
-                50: '#fff1f2',
-                100: '#ffe4e6',
-                200: '#fecdd3',
-                300: '#fda4af',
-                400: '#fb7185',
-                500: '#f43f5e',
-                800: '#9f1239',
-                900: '#881337',
-              },
-              gold: {
-                400: '#fbbf24',
-                500: '#f59e0b',
-              }
-            },
-            animation: {
-              'float': 'float 6s ease-in-out infinite',
-              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-            },
-            keyframes: {
-              float: {
-                '0%, 100%': { transform: 'translateY(0)' },
-                '50%': { transform: 'translateY(-20px)' },
-              }
-            }
-          }
-        }
-      }
-    </script>
-    <style>
-      body {
-        background-color: #fff1f2;
-        overflow-x: hidden;
-      }
-      /* Custom scrollbar */
-      ::-webkit-scrollbar {
-        width: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: #fff1f2; 
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #fda4af; 
-        border-radius: 4px;
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #fb7185; 
-      }
-    </style>
-  <script type="importmap">
-{
-  "imports": {
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
-    "react/": "https://esm.sh/react@^19.2.4/",
-    "react": "https://esm.sh/react@^19.2.4"
-  }
-}
-</script>
-</head>
+    <title>Across Miles, With Love</title>
+    <meta
+      name="description"
+      content="A heartfelt Valentine's page celebrating a long-distance love story across India and Pakistan."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
   <body>
-    <div id="root"></div>
+    <script>
+const video = document.querySelector("video");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            video.play();
+        } else {
+            video.pause();
+        }
+    });
+}, {
+    threshold: 0.5 // 50% visible before playing
+});
+
+observer.observe(video);
+</script>
+
+    <!-- Animated background glow shapes -->
+    <div class="ambient-layer" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="orb orb-c"></span>
+    </div>
+
+    <!-- Sticky mobile-first navigation -->
+    <header class="site-nav">
+      <a class="brand" href="#home">For You Eman</a>
+      <nav class="nav-links" aria-label="Main sections">
+        <a href="#story">Our Story</a>
+        <a href="#messages">Messages</a>
+        <a href="#little-things">Little Things</a>
+        <a href="#memories">Memories</a>
+        <a href="#music">Music</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <!-- Hero section -->
+      <section class="panel hero reveal is-visible" id="home" data-reveal-order="0">
+        <p class="hero-kicker">Valentine's Day gift for My Jaan</p>
+        <h1 class="hero-title">Across Borders, Still Home</h1>
+        <p class="hero-copy">
+          We started as strangers and move to Instagram messages then built something patient, respectful, and deeply real. This page holds the words that made us stronger.
+        </p>
+        <div class="hero-tags" role="list" aria-label="Relationship values">
+          <span role="listitem">India</span>
+          <span role="listitem">Pakistan</span>
+          <span role="listitem">Respect</span>
+          <span role="listitem">Faith</span>
+          <span role="listitem">Care</span>
+        </div>
+        <a class="hero-cta" href="#story">Begin Our Story</a>
+      </section>
+
+      <!-- Our Story timeline -->
+      <section class="panel reveal" id="story" data-reveal-order="1">
+        <div class="section-heading">
+          <h2>Our Story</h2>
+          <span class="heading-line" aria-hidden="true"></span>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>It Started on Instagram</h3>
+              <p>We met through Instagram and slowly moved from small talk to conversations that actually mattered.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Trust Came Before Labels</h3>
+              <p>We shared overthinking, reassurance, and honest feelings without pretending to be perfect.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Different Countries, Same Respect</h3>
+              <p>You in Pakistan and me in India, Muslim and Hindu, always respecting each other's beliefs and values.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <h3>The Little Details</h3>
+              <p>You edit my photos with so much care, and every edit feels like love in action.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Deep heartfelt chat lines as elegant bubbles -->
+      <section class="panel reveal" id="messages" data-reveal-order="2">
+        <div class="section-heading">
+          <h2>Deepest Messages</h2>
+          <span class="heading-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="chat-stack">
+          <div class="chat-row other">
+            <p class="chat-bubble">"Hum khud se bilkul bhi pyar nahi karte the... Aapke aane ke baad hum khud ko pasand karne lage hain."</p>
+          </div>
+          <div class="chat-row self">
+            <p class="chat-bubble">"Hum jaante hain aap hume kabhi hurt nahi karoge... Aapne hume itna pyar diya hai ki hum sirf aapke pyar ko hi pyar karenge."</p>
+          </div>
+          <div class="chat-row other">
+            <p class="chat-bubble">"Humari halat aapke jitni kharab toh nahi hoti... par dil nahi lagta aur dimag pata nahi kya kya sochne lagta hai."</p>
+          </div>
+          <div class="chat-row self">
+            <p class="chat-bubble">"Aap humara love at first sight Hain love hum Aapko bohat krte the lakin Mohit se yummy yummy jaan tab bane jab Aapne hume love you Jenna  bola tha meet you per"</p>
+          </div>
+          <div class="chat-row other">
+            <p class="chat-bubble">"Bohat ziada yummy yummy jaan Hain humarii hum apni yummy yummy jaan ko hi kha jaye Pagal Hain Kya hum"</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Short lines + tap-to-reveal interaction -->
+      <section class="panel reveal" id="little-things" data-reveal-order="3">
+        <div class="section-heading">
+          <h2>Little Things I Love About You</h2>
+          <span class="heading-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="quote-grid">
+          <blockquote>"Hum aapse kabhi door nahi jana chahte."</blockquote>
+          <blockquote>"Bas aapse baat hoti rahe."</blockquote>
+          <blockquote>"Aap ho toh sab theek lagta hai."</blockquote>
+          <blockquote>"Itna toh chalta hai Jenna."</blockquote>
+        </div>
+
+        <div class="reveal-notes" aria-label="Tap to reveal heartfelt notes">
+          <div class="note-card">
+            <button class="reveal-btn" data-reveal-target="note-1" aria-expanded="false">Tap to reveal</button>
+            <p id="note-1" class="hidden-note" aria-hidden="true">"Aik aik minute ghanto braber lagta hai, kahin Dil nai lagta kisi se baat krne ka dil nai krta, koi baat Kare to zehar lagta hai, Dil me bilkul light sa yani bohat light sa pain mahsoos Hota hai, light yellow color hona face ka, Kuch krne ka dil nai krta Khana piina Sona Kuch bhi nai chain se baith bhi nahi sakte tabiyat ka full kharab hona, bs jis chiz ki bechainii ho uski ko bar bar sochna or jaldi se usi ki taraf Jane ka dil krna. yahi SAb Kuch HOTA hai agr aapko kabhi hwa ho to.."</p>
+          </div>
+          <div class="note-card">
+            <button class="reveal-btn" data-reveal-target="note-2" aria-expanded="false">Tap to reveal</button>
+            <p id="note-2" class="hidden-note" aria-hidden="true">"Aap ka Dil SE bohat shukriya hume love krne k liye, Aap kya jaane hum Kitna chahte hain aapko, aap soch bhi nahi sakte, shayad hi koi hoga Jo kisi ko humare jitna Chahta hoga, humara dil hi nahi lagta kisi chiz me, hum bohat bechain se ho gaye Hain or hum aise kabhi nahi the, yaqeen kijiye aapse baat ker k aik sukoon sa milta hai or ye aleg hi kisam ka sukoon hai, Hum kisi se bhi chahe jitnii baatein ker lein un me wo baat hi nahi Jo aap me hai, unse wo sukoon hi nai milta Ulta unse hum bechain ho jate Hain, humarii bs yahi Koshish hoti hai k bs kisi traha aapse baat ho, hum nahi jaante k hum Kya baatein krte hain per aapse baat krna hume Acha lagta hai, or agr aap koi baat bilkul pyar se bol dein to humare Dil me hulchul ho jati hai or wo hulchul hume Pasand hai, hum Sara din Aapke bare me sochte hain, humara bas nai chalta warna hum kabhi aapko Raat ko Jane hi na dein, aap hume bohat ziada ache lagte Hain, Please hume kabhi bhi mat chor k jaiye ga..Hume aapse wakaii me love ho gaya h"</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Memories gallery using your real images and videos -->
+      <section class="panel reveal" id="memories" data-reveal-order="4">
+        <div class="section-heading">
+          <h2>Memories Gallery</h2>
+          <span class="heading-line" aria-hidden="true"></span>
+        </div>
+        <p class="section-subtitle">Your photos and edits, now part of this page.</p>
+
+        <div class="memory-grid">
+          <figure class="memory-card">
+            <video src="assets/memories/memory-vid-3.mp4" controls playsinline preload="metadata"></video>
+            <figcaption>Your smile, and the peace that follows.</figcaption>
+          </figure>
+
+          <figure class="memory-card">
+            <video src="assets/memories/memory-vid-4.mp4" controls playsinline preload="metadata"></video>
+            <figcaption>Every edit from you feels personal.</figcaption>
+          </figure>
+
+          <figure class="memory-card">
+            <video src="assets/memories/memory-vid-5.mp4" controls playsinline preload="metadata"></video>
+            <figcaption>Distance is real, but so are we.</figcaption>
+          </figure>
+
+          <figure class="memory-card video-card">
+            <video src="assets/memories/memory-vid-1.mp4" controls playsinline preload="metadata"></video>
+            <figcaption>A moving memory, kept close.</figcaption>
+          </figure>
+
+          <figure class="memory-card featured video-card">
+            <video src="assets/memories/memory-vid-2.mp4" controls playsinline preload="metadata"></video>
+            <figcaption>Little moments worth replaying.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+     
+
+      <!-- User-controlled music only -->
+      <section class="panel reveal" id="music" data-reveal-order="6">
+        <div class="section-heading">
+          <h2>Our Song</h2>
+          <span class="heading-line" aria-hidden="true"></span>
+        </div>
+
+        <div class="music-shell">
+          <audio id="bg-music" src="assets/music/our-song.mp3" preload="none"></audio>
+          <button id="music-toggle" class="music-btn" aria-pressed="false">Play Music</button>
+          <label class="volume-wrap" for="volume-slider">
+            Volume
+            <input id="volume-slider" type="range" min="0" max="100" value="70" />
+          </label>
+          <p id="music-status" class="music-status">Paused</p>
+        </div>
+      </section>
+
+      <!-- Footer personal note -->
+      <footer class="panel footer reveal" data-reveal-order="7">
+        <p>Thank you for every long message, every reassurance, and every effort behind the scenes.</p>
+        <p class="signature">Made with love from India, for you in Pakistan.</p>
+      </footer>
+    </main>
+
+    <script type="module" src="./script.js"></script>
   </body>
 </html>
